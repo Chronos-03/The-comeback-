@@ -1,0 +1,21 @@
+:root {
+    --bg-color: #121214;
+}
+
+
+
+
+
+body , html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--bg-color);
+    color
+
+}
+.boss {
+    margin:0;
+    padding: 0%;
+    background-color: rgb(220, 95, 95);
+}

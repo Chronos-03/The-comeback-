@@ -35,7 +35,7 @@ body , html {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: solid #e1cdcd;
+    border-bottom: 2px solid goldenrod;
     padding-bottom: 1.2rem;
 }
 .my-name {
@@ -150,5 +150,36 @@ body , html {
 
 .profile-image {
     border: 3px solid goldenrod;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background-color: #5a1419;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    color: var(--text-muted);
+    border-top: 1px solid goldenrod;
+    padding-top: 1rem;
+    margin-top: auto;
+}
 
+.social-pages {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.arrow-controls {
+    display: flex;
+    gap: 1rem;
+}
+.social-pages .links{
+    align-items:flex-end;
+    display: flex;
+    gap: 1.5rem;
 }

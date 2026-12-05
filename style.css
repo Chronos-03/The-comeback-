@@ -6,8 +6,9 @@
     --text-white: #eceae6;
     --text-muted: #8cs8884;
     --gold: #d4a373;
-    --font-mono: Times , sans-serif;
-    --font-tech: Times, sans-serif;
+    --font-mono: "Times New Roman", Times, serif;
+    --font-tech: "Times New Roman", Times, serif;
+
 }
 body , html {
     margin: 0;
@@ -20,10 +21,10 @@ body , html {
     line-height: 1.6;
     min-height: 100vh;
 }
-.boss {
+.main-site {
     max-width: 1440px;
     margin: 0 auto;
-    padding: 2.5em 3.5em;
+    padding: 2rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -64,4 +65,38 @@ body , html {
 .nav-links a:active {
     color: rgb(33, 33, 120);
 }
+
+.landing {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 9rem;
+    align-items: stretch;
+    flex: 1;
+    margin-bottom: 4rem;
+    /* background-color: white; */
+}
+.left-card {
+    background-color: #bc0b17;
+    border: 2px solid orange;
+    padding: 1rem;
+    position: relative;
+}
+
+.bracket {
+    position: absolute;
+    top: 10px;
+    left: 24px;
+    color: #000000;
+    padding: 1px;
+    font-size: 3rem;
+    font-weight: bolder;
+}
+
+.maintitle {
+    font-size: 5rem;
+    font-weight: 800;
+    letter-spacing: -0.09rem;
+    margin-bottom: 0.2rem;
+}
+
 

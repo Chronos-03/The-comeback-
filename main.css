@@ -1,14 +1,8 @@
 :root {
-    --bg-color: #121214;
-    --panel-red: #2c1215;
-    --crimson: #8c1d24;
-    --border-crimson: #5a1419;
+    --bg-color: #28282b;
     --text-white: #eceae6;
     --text-muted: #8cs8884;
-    --gold: #d4a373;
     --font-mono: "Times New Roman", Times, serif;
-    --font-tech: "Times New Roman", Times, serif;
-
 }
 * {
     box-sizing: border-box;

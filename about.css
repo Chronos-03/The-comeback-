@@ -1,0 +1,13 @@
+:root {
+    --bg-color: #28282b;
+    --text-white: #eceae6;
+    --text-muted: #8cs8884;
+    --font-mono: "Times New Roman", Times, serif;
+}
+body , html{
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    font: var(--font-mono);
+    text-decoration: none;
+    
+}

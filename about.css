@@ -1,5 +1,5 @@
 :root {
-    --bg-color: #39393c;
+    --bg-color: #5b5555;
     --text-white: #eceae6;
     --text-muted: #8cs8884;
     --font-mono: "Times New Roman", Times, serif;
@@ -49,7 +49,7 @@ header {
 }
 
 .navlinks-about a:hover {
-    color: rgb(232, 145, 73);
+    color: rgb(242, 110, 2);
 }
 .about-main {
     flex: 1;
@@ -66,7 +66,7 @@ header {
 }
 
 .about-main .p1 {
-    color: rgb(237, 111, 111);
+    color: rgb(0, 0, 0);
     font-weight: bolder;
     font-style: oblique;
     font-family:  Times, 'Times New Roman', serif;
@@ -74,7 +74,7 @@ header {
     letter-spacing: 0.04rem;
 }
 .about-main .p2 {
-    color:  rgb(237, 111, 111);
+    color:  rgb(0, 0, 0);
     font-weight: bolder;
     font-style: oblique;
     font-family:  Times, 'Times New Roman', serif;
@@ -82,7 +82,7 @@ header {
     letter-spacing: 0.04rem;
 }
 .about-main .p3 {
-    color: goldenrod;
+    color: rgb(0, 0, 0);
     font-weight: bolder;
     font-style: oblique;
     font-family: Times, 'Times New Roman' , serif;
@@ -95,19 +95,22 @@ header {
     letter-spacing: 0.01rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    color: rgb(234, 203, 203);
+    color: rgb(0, 0, 0);
+    text-align: center;
 }
 .about-main .myfeatures{
     line-height:  3rem;
     font-size: 1.5rem;
     font-family:  'Times New Roman', Times, serif;
     font-weight: 600;
+    margin-top :0;
 }
 
 .about-main .myfeatures .tools {
     color: rgb(255, 162, 0);
     font-weight: 900;
     font-style: italic;
+    padding: 0;
 }
 
 .about-main .myfeatures .tools .heading{
@@ -115,4 +118,46 @@ header {
     font-size: 2rem;
     text-decoration: none;
     font-style: normal;
+}
+.about-main .studies {
+    padding: 0;
+    line-height: 3rem;
+    font-size: 1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+
+.about-main .years .studies {
+    color: rgb(255, 162, 0);
+    font-weight: 900;
+    text-decoration: none;
+    font-style: italic;
+}
+
+.about-main .years .studies .studies-heading {
+    color: white;
+    font-size: 2rem;
+    text-decoration: none;
+    font-style: normal;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-top: 2px solid black;
+    font-size: 1.5rem;
+}
+
+footer nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items:flex-start;
+}
+
+footer nav a:hover{
+    color: rgb(0, 0, 255);
+    font-size: 1.5rem;
 }

@@ -1,5 +1,5 @@
 :root {
-    --bg-color: #28282b;
+    --bg-color: #39393c;
     --text-white: #eceae6;
     --text-muted: #8cs8884;
     --font-mono: "Times New Roman", Times, serif;
@@ -48,7 +48,7 @@ body , html {
 
 .nav-links a {
     color:var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 1.2rem;
     font-weight: bold;
     font-style: italic;
     letter-spacing: 0.04rem;

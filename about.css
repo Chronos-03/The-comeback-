@@ -1,5 +1,5 @@
 :root {
-    --bg-color: #28282b;
+    --bg-color: #39393c;
     --text-white: #eceae6;
     --text-muted: #8cs8884;
     --font-mono: "Times New Roman", Times, serif;
@@ -9,5 +9,75 @@ body , html{
     color: var(--text-white);
     font: var(--font-mono);
     text-decoration: none;
-    
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid goldenrod;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 2rem;;
+}
+
+.myname-about {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.myname-about span {
+    font-style: italic;
+    color: rgb(234, 181, 112);
+}
+
+.navlinks-about {
+    display: flex;
+    gap: 2rem;
+    font-style: oblique;
+    font-size: 1.2rem;
+}
+
+.navlinks-about a:hover {
+    color: rgb(232, 145, 73);
+}
+.about-main {
+    flex: 1;
+    max-width: 720px;
+    margin-bottom: 2rem;
+}
+.about-main h1 {
+    color: rgb(236, 175, 21);
+    font-weight: 900;
+    font-size: 3rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    line-height: normal;
+}
+
+.about-main .p1 {
+    color: rgb(237, 111, 111);
+    font-weight: bolder;
+    font-style: oblique;
+    font-family:  Times, 'Times New Roman', serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.04rem;
+}
+.about-main .p2 {
+    color:  rgb(237, 111, 111);
+    font-weight: bolder;
+    font-style: oblique;
+    font-family:  Times, 'Times New Roman', serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.04rem;
 }

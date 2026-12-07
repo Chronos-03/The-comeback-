@@ -111,3 +111,43 @@ header {
     margin-bottom: 0.5rem;
 }
 
+.projectcard p {
+    color:white;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    border-top: 1px solid #5b5555;
+    padding-top: 0.75rem;
+}
+
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid black;
+    padding-top: 1rem;
+}
+
+.tech {
+    color: rgb(234, 181, 112);
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top : 1rem;
+    padding-bottom: 1rem;
+    border-top: 2px solid goldenrod;
+    font-size: 1.2rem;
+}
+footer nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+footer nav a:hover{
+    color: black;
+}

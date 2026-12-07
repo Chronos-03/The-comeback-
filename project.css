@@ -4,20 +4,110 @@
     --text-muted: #8c8884;
     --font-mono: "Times New Roman", Times, serif;
 }
-body,html {
+
+body ,html {
     background-color: var(--bg-color);
-    color:var(--text-white);
-    font-family: var(--font-mono);
+    color: var(--text-white);
+    font-family: var(--text-muted);
     max-width: 1440px;
     min-height: 100vh;
     margin: auto;
     display: flex;
     flex-direction: column;
-    padding: auto;
+    padding: 0.5rem;
 }
 
 .main-site {
     color: white;
     text-decoration: none;
-    
+    min-height: 100vh;
 }
+a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid goldenrod;
+    padding-bottom: 0.8rem;
+    font-size: 2rem;
+}
+.myname-project {
+    color: white;
+    font-weight: 500;
+}
+
+.myname-project span {
+    color: goldenrod;
+    font-style: italic;
+}
+
+.navlinks-project {
+    display: flex;
+    gap: 2rem;
+    font-style: oblique;
+    font-size: 1.2rem;
+}
+
+.navlinks-project a:hover {
+    color: rgb(242 , 110 , 2);
+}
+.navlinks-project a.active {
+    color: rgb(242 , 110 , 2);
+}
+
+.project-main {
+    flex: 1;
+    margin-bottom: 2.5rem;
+}
+
+.project-main h1 {
+    color: rgb(236 , 175 , 21);
+    font-weight: 900;
+    font-size: 3rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-main .p1-projects {
+    color: black;
+    font-weight: bolder;
+    font-size: 1.3rem;
+    font-style: oblique;
+    margin-top: 0.5rem;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4rem;
+}
+
+.projectcard {
+    background-color: #464141;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.projectcard:hover {
+    background-color:  #6a6767;
+    border-color: goldenrod;
+    transform: translateY(-5px);
+}
+.projectcard h2 {
+    color: rgb(252 , 162, 0);
+    font-size: 1.9rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+

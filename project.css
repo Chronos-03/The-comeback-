@@ -1,0 +1,23 @@
+:root {
+    --bg-color: #5b5555;
+    --text-white: #eceae6;
+    --text-muted: #8c8884;
+    --font-mono: "Times New Roman", Times, serif;
+}
+body,html {
+    background-color: var(--bg-color);
+    color:var(--text-white);
+    font-family: var(--font-mono);
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: auto;
+}
+
+.main-site {
+    color: white;
+    text-decoration: none;
+    
+}

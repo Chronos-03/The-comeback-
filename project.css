@@ -118,6 +118,14 @@ header {
     border-top: 1px solid #5b5555;
     padding-top: 0.75rem;
 }
+.projectimage {
+     display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1.75px solid black;
+    margin-bottom: 1rem;
+}
 
 .card-footer{
     display: flex;

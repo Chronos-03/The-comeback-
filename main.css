@@ -15,6 +15,10 @@ body , html {
     line-height: 1.6;
     min-height: 100vh;
 }
+a {
+    color: white;
+    text-decoration: none;
+}
 .main-site {
     max-width: 1440px;
     margin: 0 auto;
@@ -27,25 +31,27 @@ body , html {
 .main-site .active {
     color:rgb(242 , 110 ,2);
 }
-
-.top-nav {
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 2px solid goldenrod;
-    padding-bottom: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
 }
-.my-name {
-    font-weight: bold;
-    font-size: 1.2rem;
-    letter-spacing: -0.02em;
+.my-name{
+    color: var(--text-white);
+    font-weight: 500;
 }
-
+.my-name span {
+    font-style: italic;
+    color: rgb(234, 181, 112);
+}
 .nav-links {
     display: flex;
     gap: 2rem;
 }
-
 .nav-links a {
     color:var(--text-muted);
     font-size: 1.2rem;
@@ -53,8 +59,8 @@ body , html {
     font-style: italic;
     letter-spacing: 0.04rem;
     position: relative;
+    text-decoration: none;
 }
-
 .nav-links a:hover {
     color: rgb(232, 145, 73);
 }
@@ -62,7 +68,6 @@ body , html {
 .nav-links a:active {
     color: rgb(33, 33, 120);
 }
-
 .landing {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
@@ -146,8 +151,6 @@ body , html {
     color: white;
     transform: translateY(-3px);
 }
-
-
 .card-right {
     position: relative;
     display: flex;
@@ -181,7 +184,7 @@ footer {
     align-items: center;
     padding-top: 1rem;
     padding-bottom: 1rem;
-    border-top: 2px solid black;
+    border-top: 2px solid goldenrod;
     font-size: 1.5rem;
 }
 footer nav {

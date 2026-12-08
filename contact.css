@@ -28,6 +28,9 @@ header {
     padding-bottom: 0.5rem;
     font-size: 2rem;
 }
+.mainbox a.active {
+    color:rgb(242, 110 , 2)
+}
 .myname-contact {
     color: goldenrod;
     font-weight: 650;

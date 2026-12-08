@@ -23,7 +23,6 @@ a {
 .main-site {
     max-width: 1440px;
     margin: 0 auto;
-    padding: 2rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -80,7 +79,7 @@ header {
 }
 .left-card {
     background-color: #464141;
-    border: 2px solid orange;
+    border: 2.5px solid black;;
     border-radius: 15px;
     padding: 2rem;
     display: flex;
@@ -170,29 +169,38 @@ header {
 
 .profile-image {
     width: 100%;
-    height: 750px;
+    height: 540px;
+    object-fit: cover;
+    object-position: top;
     border-radius: 10px;
-    border: 3px solid goldenrod;
+    border: 3px solid black;
     flex: 1;
     position: relative;
     overflow: hidden;
     background-color: #5a1419;
     display: block
 }
+
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
+    padding: 1rem 0;
     border-top: 2px solid goldenrod;
     font-size: 1.5rem;
+    margin-top: auto;
 }
 footer nav {
     display: flex;
     gap: 1.5rem;
-    align-items: flex-start;
 }
-footer nav a:hover {
-    color: rgb(242, 110 , 2);
-} 
+
+footer nav a:hover{
+    color: black;
+    transform: translateY(-4px);
+}
+.footernote {
+    font-size: 1rem;
+    color: black;
+    margin: 0;
+}

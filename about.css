@@ -55,7 +55,7 @@ header {
     color: rgb(242, 110, 2);
 }
 .about-main {
-    background-color: #414141;
+    background-color: #464141;
     border: 2px solid black;
     border-radius: 10px;
     padding: 1.5rem 2rem ;
@@ -144,24 +144,27 @@ header {
     text-decoration: none;
     font-style: normal;
 }
-
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
+    padding: 1rem 0;
     border-top: 2px solid goldenrod;
     font-size: 1.5rem;
+    margin-top: auto;
 }
-
 footer nav {
     display: flex;
     gap: 1.5rem;
-    align-items:flex-start;
 }
 
 footer nav a:hover{
-    color: rgb(0, 0, 255);
-    font-size: 1.5rem;
+    color: black;
+    transform: translateY(-4px);
+}
+
+.footernote-about {
+    font-size: 1rem;
+    color: black;
+    margin: 0;
 }

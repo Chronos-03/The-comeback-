@@ -29,7 +29,7 @@ header {
     padding-bottom: 0.5rem;
     font-size: 2rem;;
 }
-.mainbox a.active {
+.main-site a.active {
     color:rgb(242, 110 , 2)
 }
 .myname-contact {
@@ -49,7 +49,14 @@ header {
 .nav-links-contacts a:hover {
     color: rgb(242, 110 , 2);
 }
-
+.contacts-main {
+    background-color: #464141;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
 .contacts-main h1 {
     color:  rgb(236, 175, 21);
     font-weight: 900;
@@ -105,6 +112,7 @@ header {
     font-family: 'Times New Roman', Times, serif;
     background-color: rgb(77, 72, 72);
     border: 2px solid black;
+    border-radius: 10px;;
 }
 .contact-form textarea {
     padding: 0.5rem;
@@ -113,6 +121,7 @@ header {
     background-color:  rgb(77, 72, 72);
     border: 2px solid black;
     text-align: center;
+    border-radius: 10px;
 }
 .contact-form button {
     margin-top: 0.5rem;
@@ -133,22 +142,27 @@ header {
     color: white;
     transform:  translateY(-4px);
 }
-
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-    border-top: 2px solid black;
+    padding: 1rem 0;
+    border-top: 2px solid goldenrod;
     font-size: 1.5rem;
+    margin-top: auto;
 }
 footer nav {
     display: flex;
     gap: 1.5rem;
-    align-items: flex-start;
 }
-footer nav a:hover {
+
+footer nav a:hover{
     color: black;
     transform: translateY(-4px);
-} 
+}
+
+.footernote-contacts {
+    font-size: 1rem;
+    color: black;
+    margin: 0;
+}

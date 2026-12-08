@@ -4,10 +4,11 @@
     --text-muted: #8c8884;
     --font-mono: "Times New Roman", Times, serif;
 }
-body ,html {
+body , html{
     background-color: var(--bg-color);
     color: var(--text-white);
-    font-family: var(--text-muted);
+    font-family: var(--font-mono);
+    text-decoration: none;
     max-width: 1440px;
     min-height: 100vh;
     margin: auto;
@@ -26,18 +27,18 @@ header {
     border-bottom: 2px solid goldenrod;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
-    font-size: 2rem;
+    font-size: 2rem;;
 }
 .mainbox a.active {
     color:rgb(242, 110 , 2)
 }
 .myname-contact {
-    color: goldenrod;
+    color: white;
     font-weight: 650;
 }
 .myname-contact span {
     font-style: italic;
-    color: rgb(237, 168, 111);
+    color: rgb(234, 181, 112);
 }
 .nav-links-contacts {
     display: flex;
@@ -48,11 +49,7 @@ header {
 .nav-links-contacts a:hover {
     color: rgb(242, 110 , 2);
 }
-.contacts-main {
-    flex: 1;
-    max-width: 720px;
-    margin-bottom : 2em;
-}
+
 .contacts-main h1 {
     color:  rgb(236, 175, 21);
     font-weight: 900;
@@ -61,14 +58,19 @@ header {
     margin-bottom: 0.5rem;
 }
 .contacts-main .contacts-p1{
-    color: rgb(0 , 0, 0);
-    font-weight: bolder;
+    color: white;
+    font-weight: bold;
     font-style: oblique;
-    font-size: 1.3rem;
+    font-size: 1.4rem;
     letter-spacing: 0.04rem;
+    line-height: 1.7rem;
+    margin-bottom: 0;
+    margin-top: 0;
+    font-family: sans-serif;
+
 }
 .contacts-main h2 {
-    color: rgb(0 , 0, 0);
+    color: rgb(236, 175, 21);
     font-size: 2.5rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
@@ -122,11 +124,16 @@ header {
     font-weight: 900;
     cursor: pointer;
     background-color: goldenrod;
+    margin-bottom: 1rem;
+    border-radius: 13px;
+
 }
 .contact-form button:hover {
     background-color: rgb(242, 110 , 2);
     color: white;
+    transform:  translateY(-4px);
 }
+
 footer {
     display: flex;
     justify-content: space-between;
@@ -142,5 +149,6 @@ footer nav {
     align-items: flex-start;
 }
 footer nav a:hover {
-    color: rgb(242, 110 , 2);
+    color: black;
+    transform: translateY(-4px);
 } 

@@ -4,16 +4,17 @@
     --font-mono: "Times New Roman", Times, serif;
 }
 
-body , html {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+body , html{
+    background-color: var(--bg-color);
     color: var(--text-white);
     font-family: var(--font-mono);
-    background-color: var(--bg-color);
-    font-size: 14px;
-    line-height: 1.6;
+    text-decoration: none;
+    max-width: 1440px;
     min-height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
 }
 a {
     color: white;
@@ -38,7 +39,7 @@ header {
     border-bottom: 2px solid goldenrod;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
-    font-size: 2rem;
+    font-size: 2rem;;
 }
 .my-name{
     color: var(--text-white);

@@ -166,3 +166,49 @@ footer nav a:hover{
     color: black;
     margin: 0;
 }
+
+@media (max-width: 780px) {
+    header {
+        flex-direction:  column;
+        gap: 0.4rem;
+        font-size: 1rem;
+    }
+    .nav-links-contacts {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .contacts-main {
+        padding: 1rem;
+    }
+    .contacts-main h1 {
+        font-size: 2.7rem;
+    }
+    .contacts-main h2 {
+        font-size: 1.7rem;
+    }
+    .contacts-main .contacts-p1 {
+        font-size: 1.2rem;
+    }
+    .my-links .link-item {
+        font-size: 1.4rem;
+    }
+    .my-links .link-item a {
+        font-size: 1.2rem;
+    }
+    .contact-form input {
+        width : 100%;
+        box-sizing: border-box;
+        padding: 0.7rem;
+    }
+    .contact-form textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.7rem;
+    }
+    footer {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+}

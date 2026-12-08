@@ -168,3 +168,53 @@ footer nav a:hover{
     color: black;
     margin: 0;
 }
+@media (max-width:780px) {
+    header {
+        flex-direction: column;
+        gap: 0.4rem;
+        font-size: 1rem;
+    }
+
+    .navlinks-about {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-main {
+        padding: 0.7rem;
+    }
+
+    .about-main h1 {
+        font-size: 2.3rem;
+    }
+
+    .about-main h2 {
+        font-size: 1.7rem;
+    }
+    .about-main .p1 , .about-main .p2 , .about-main .p3 {
+        font-size: 1.2rem;
+    }
+    .about-main .myfeatures {
+        font-size: 1.1rem;
+    }
+
+    .about-main .studies {
+        padding: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    .about-main .myfeatures .tools .heading {
+        font-size: 1.3rem;
+    }
+
+    .about-main .years .studies .studies-heading {
+        font-size: 1.3rem;
+    }
+
+    footer {
+         flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+}

@@ -135,7 +135,14 @@ header {
     border-top: 2px solid black;
     padding-top: 1rem;
 }
-
+.status {
+    background-color: #363232;
+    border: 2px solid goldenrod;
+    color: goldenrod;
+    border-radius: 5px;
+    font-size: 0.65rem;
+    padding: 0.15rem 0.6rem;
+}
 .tech {
     color: rgb(234, 181, 112);
     font-style: italic;

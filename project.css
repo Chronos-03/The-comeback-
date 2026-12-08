@@ -8,7 +8,7 @@
 body ,html {
     background-color: var(--bg-color);
     color: var(--text-white);
-    font-family: var(--text-muted);
+    font-family: var(--font-mono);
     max-width: 1440px;
     min-height: 100vh;
     margin: auto;
@@ -172,4 +172,48 @@ footer nav a:hover{
     font-size: 1rem;
     color: black;
     margin: 0;
+}
+
+@media(max-width: 780px) {
+    header {
+        flex-direction: column;
+        gap: 0.4rem;
+        font-size: 1rem;
+    }
+
+    .navlinks-project {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .project-main h1 {
+        font-size: 1.5rem;
+    }
+
+    .project-main .p1-projects {
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+
+    .project-grid {
+        grid-template-columns: 1.5fr;
+    }
+
+    .projectcard {
+        padding: 1.2rem;
+    }
+    .projectcard h2 {
+        font-size: 1.5rem;
+    }
+    .card-footer {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    footer {
+         flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+
 }

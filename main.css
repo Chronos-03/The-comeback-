@@ -1,12 +1,9 @@
 :root {
-    --bg-color: #39393c;
+    --bg-color: #5b5555;
     --text-white: #eceae6;
-    --text-muted: #8cs8884;
     --font-mono: "Times New Roman", Times, serif;
 }
-* {
-    box-sizing: border-box;
-}
+
 body , html {
     margin: 0;
     padding: 0;
@@ -26,6 +23,9 @@ body , html {
     flex-direction: column;
     justify-content: space-between;
     min-height: 100vh;
+}
+.main-site .active {
+    color:rgb(242 , 110 ,2);
 }
 
 .top-nav {
@@ -73,22 +73,25 @@ body , html {
     min-height: 0;
 }
 .left-card {
-    background-color: #bc0b17;
-    border: 3px solid orange;
-    border-radius: 3px;
-    padding: 1rem;
-    position: relative;
-    overflow: hidden;
+    background-color: #464141;
+    border: 2px solid orange;
+    border-radius: 15px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+}
+.left-card:hover {
+    border-color:goldenrod;
 }
 
 .bracket {
-    position: absolute;
-    top: 10px;
-    left: 24px;
-    color: #000000;
+    color: goldenrod;
     padding: 1px;
     font-size: 3rem;
     font-weight: bolder;
+    letter-spacing: 0.1rem;
+    margin-bottom: 0.5rem;
 }
 
 .maintitle {
@@ -120,15 +123,31 @@ body , html {
     padding-left: 0.35rem;
 }
 .aboutme {
-    font-size: 1.65rem;
-    font-weight: 500;
-    color: black;
+    font-size: 1.35rem;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    line-height: 1.35;
-    max-width: 600px;
-    margin-bottom: 2rem;
-    margin-top: 2rem;
+    line-height: 1.6;
+    margin: 1.5rem 0 2rem;
 }
+
+.projectbutton {
+    text-decoration: none;
+    display: inline-block;
+    background-color: goldenrod;
+    color: black;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 0.7rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.projectbutton:hover{
+    background-color: rgb(242 , 110 ,2);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
 .card-right {
     position: relative;
     display: flex;
@@ -141,43 +160,35 @@ body , html {
 }
 
 .profile-frame {
-    width: 1em;
-    object-fit: cover;
-    object-position: top center;
+    width: 100%;
+    height: 100%;
 }
 
 .profile-image {
+    width: 100%;
+    height: 750px;
+    border-radius: 10px;
     border: 3px solid goldenrod;
     flex: 1;
     position: relative;
     overflow: hidden;
     background-color: #5a1419;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block
 }
-.bottom-footer {
+footer {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     align-items: center;
-    font-size: 1rem;
-    color: var(--text-muted);
-    border-top: 1px solid goldenrod;
     padding-top: 1rem;
-    margin-top: auto;
+    padding-bottom: 1rem;
+    border-top: 2px solid black;
+    font-size: 1.5rem;
 }
-
-.social-pages {
+footer nav {
     display: flex;
-    align-items: center;
-    gap: 2rem;
+    gap: 1.5rem;
+    align-items: flex-start;
 }
-.arrow-controls {
-    display: flex;
-    gap: 3rem;
-}
-.social-pages .links{
-    display: flex;
-    justify-content: flex-end;
-    gap: 2rem;
-}
+footer nav a:hover {
+    color: rgb(242, 110 , 2);
+} 
